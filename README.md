@@ -1,4 +1,4 @@
-# SIAGA LUMPUR LAPINDO, SIDOARJO
+# SIAGA LUSI
 
 ## Deskripsi
 **Siaga Lusi** adalah WebGIS kebencanaan yang dirancang untuk memantau dan memitigasi risiko semburan lumpur panas di Kecamatan Porong, Sidoarjo. WebGIS ini menyediakan informasi spasial berupa zona jarak indikatif dari pusat semburan (*Multiple Ring Buffer* 0-1 km, 1-2 km, dan 2-3 km) serta status operasional titik fasilitas di sekitar tanggul penahan lumpur.
