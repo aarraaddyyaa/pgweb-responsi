@@ -24,6 +24,6 @@ Fitur utama:
 ## _Screenshoot_
 
 <img width="1600" height="802" alt="beranda" src="https://github.com/user-attachments/assets/5e3b2c3b-f42c-4527-8b99-27c9679165b5" />
+<img width="1600" height="760" alt="peta" src="https://github.com/user-attachments/assets/eeb8e9d1-45fa-4d4e-bacd-55c101cae23f" />
 <img width="777" height="632" alt="cek_titik" src="https://github.com/user-attachments/assets/58e418f7-5124-4cf2-8765-ef6d97bf6ca6" />
 <img width="1600" height="760" alt="tabel" src="https://github.com/user-attachments/assets/022834b6-6a13-40de-9189-67f5a8dd8d06" />
-<img width="1600" height="760" alt="peta" src="https://github.com/user-attachments/assets/eeb8e9d1-45fa-4d4e-bacd-55c101cae23f" />
