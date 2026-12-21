@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS Lumpur Panas Sidoarjo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(20, 20, 20, 0.72), rgba(20, 20, 20, 0.72)),
+                url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            color: white;
+            padding: 130px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">SIAGA LUSI SIDOARJO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="peta.php">Peta Interaktif</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tabel.php">Data Pemantauan</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">WebGIS Mitigasi Lumpur Panas Sidoarjo</h1>
+            <p class="lead mb-4">Pemetaan zona terdampak, radius aman penyangga, titik tanggul pemantauan, dan fasilitas
+                layanan darurat di Kecamatan Porong, Kabupaten Sidoarjo.</p>
+            <a href="peta.php" class="btn btn-warning btn-lg fw-bold me-2">Buka Peta WebGIS</a>
+            <a href="tabel.php" class="btn btn-outline-light btn-lg">Lihat Data Tabel</a>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row text-center g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-top border-danger border-4">
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold text-danger">Zona Bahaya (1 km)</h5>
+                        <p class="card-text text-muted mb-0">
+                            Area inti pusat semburan utama di Kecamatan Porong dengan risiko tertinggi dan tertutup bagi
+                            aktivitas masyarakat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-top border-warning border-4">
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold text-warning">Zona Waspada (2 km)</h5>
+                        <p class="card-text text-muted mb-0">
+                            Kawasan tanggul penahan dan pos pemantauan intensif (PPLS) yang memerlukan pengawasan
+                            kondisi secara berkala.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-top border-success border-4">
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold text-success">Zona Penyangga (3 km)</h5>
+                        <p class="card-text text-muted mb-0">
+                            Area penyangga dan fasilitas pendukung mitigasi, aliran Sungai Porong, serta akses menuju
+                            titik aman relokasi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <small>Responsi Praktikum PGWEB 2026 &mdash; Sarjana Terapan Sistem Informasi Geografis UGM</small>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
